@@ -3,7 +3,7 @@
 <p align="center">Real-time crop counting on field robots, running computer vision on the edge.</p>
 
 <p align="center">
-  <img src="assets/2026-05-06-20-56-02.png" alt="Argos en operación">
+  <img src="assets/demo.gif" alt="Argos detecting blueberries in the field" width="100%">
 </p>
 
 ## Features
