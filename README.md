@@ -2,7 +2,9 @@
 
 <p align="center">Real-time crop counting on field robots, running computer vision on the edge.</p>
 
-https://github.com/user-attachments/assets/0b6092c5-ef9c-48a0-8d25-13ed90f7f1ff
+https://github.com/user-attachments/assets/a816f761-2d2b-4ea7-8e4c-a9812ec11240
+
+
 
 ## Features
 
